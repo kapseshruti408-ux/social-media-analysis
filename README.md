@@ -80,9 +80,9 @@ http://localhost:8501
 - Building interactive dashboards with Streamlit and Plotly
 
 ## Author
-- Name  : Avni Jain 
-- Email : avnijain55555@gmail.com
-- GitHub: Avni2027
+- Name  : Shruti kapse 
+- Email : kapseshruti408@gmail.com
+- GitHub: kapseshruti408-ux
   
 
 ## Acknowledgements
